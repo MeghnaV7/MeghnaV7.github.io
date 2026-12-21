@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meghna Varma | Astrophysics</title>
+<meta name="description" content="Meghna Varma, Master's student in Paris working on galaxy evolution at high redshift and the role of environment. Looking for a PhD position.">
+<meta property="og:title" content="Meghna Varma | Astrophysics">
+<meta property="og:description" content="Galaxy evolution at high redshift, the cosmic web, and galaxy environment.">
+<meta property="og:image" content="images/banner.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23a8432f'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='28' fill='white' text-anchor='middle'%3EMV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+.collab {
+  margin: 48px 0 0;
+  padding: 22px 26px;
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  font-family: var(--serif);
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.5;
+}
+.collab a { font-style: normal; font-family: var(--sans); font-size: 17px; font-weight: 600; }
+  :root {
+    --bg: #fbfaf7;
+    --panel: #ffffff;
+    --ink: #1c2230;
+    --muted: #5d6475;
+    --line: #e4e1da;
+    --accent: #a8432f;
+    --accent-soft: #f4e6e1;
+    --chip: #eef0f4;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "Source Sans 3", -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10131a;
+      --panel: #161a23;
+      --ink: #e7e8ec;
+      --muted: #9aa1b2;
+      --line: #262b37;
+      --accent: #e48f74;
+      --accent-soft: #2a1f1d;
+      --chip: #1e2330;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--sans); font-size: 17px; line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  img { max-width: 100%; display: block; }
+
+  /* Hero: background image behind name, down to the tabs */
+  .hero {
+    position: relative; color: #fff;
+    background:
+      linear-gradient(90deg, rgba(7,9,16,.65) 0%, rgba(7,9,16,.40) 50%, rgba(7,9,16,.10) 100%),
+      url("images/header.jpg") center / cover no-repeat,
+      url("webb-flickr-52660766241-63ab077ba6-4k-slice.jpg") center / cover no-repeat,
+      #0b0d14;
+  }
+  .hero-inner {
+    max-width: 1080px; margin: 0 auto; padding: 84px 32px 88px;
+    display: flex; gap: 40px; align-items: center;
+  }
+  .photo {
+    width: 156px; height: 156px; border-radius: 50%; flex: none;
+    background: rgba(255,255,255,.10); border: 3px solid rgba(255,255,255,.85);
+    display: grid; place-items: center; overflow: hidden; position: relative;
+    box-shadow: 0 10px 40px rgba(0,0,0,.45);
+  }
+  .photo img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+  .photo span { font-family: var(--serif); font-size: 54px; color: #fff; }
+  h1 {
+    font-family: var(--serif); font-weight: 500; font-size: 52px; line-height: 1.05;
+    margin: 0 0 10px; letter-spacing: -0.015em; text-shadow: 0 2px 18px rgba(0,0,0,.5);
+  }
+  .role { color: rgba(255,255,255,.85); margin: 0 0 18px; font-size: 17.5px; text-shadow: 0 1px 10px rgba(0,0,0,.6); }
+  .status {
+    display: inline-block; font-size: 14px; font-weight: 600; letter-spacing: .01em;
+    color: #ffe1d6; background: rgba(228,143,116,.22); border: 1px solid rgba(255,200,180,.45);
+    padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+    backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+  }
+  .links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    display: inline-flex; align-items: center; gap: 8px; color: #fff; font-size: 15px;
+    border: 1px solid rgba(255,255,255,.4); padding: 6px 15px; border-radius: 999px;
+    background: rgba(255,255,255,.06); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+  }
+  .links a:hover { background: rgba(255,255,255,.18); text-decoration: none; }
+  .links svg { width: 16px; height: 16px; flex: none; fill: currentColor; }
+  .credit {
+    position: absolute; right: 18px; bottom: 8px; margin: 0; max-width: 62%;
+    text-align: right; font-size: 11.5px; line-height: 1.35; color: rgba(255,255,255,.62);
+  }
+  .credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+  /* Tabs */
+  .tabs {
+    position: sticky; top: 0; z-index: 20;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .tabs-inner {
+    max-width: 1080px; margin: 0 auto; padding: 0 22px;
+    display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none;
+  }
+  .tabs-inner::-webkit-scrollbar { display: none; }
+  .tabs a {
+    color: var(--muted); font-size: 15.5px; padding: 15px 12px 13px; white-space: nowrap;
+    border-bottom: 2px solid transparent;
+  }
+  .tabs a:hover { color: var(--ink); text-decoration: none; }
+  .tabs a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+
+  /* Panels */
+  main { max-width: 1080px; margin: 0 auto; padding: 48px 32px 80px; }
+  .panel[hidden] { display: none; }
+  .panel { animation: fade .25s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: 30px; margin: 0 0 24px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  .lead { font-size: 19px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+  .chips li { background: var(--chip); padding: 5px 12px; border-radius: 6px; font-size: 14.5px; }
+
+  .highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 32px; }
+  .highlights a {
+    display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; color: var(--ink);
+  }
+  .highlights a:hover { border-color: var(--accent); text-decoration: none; }
+  .highlights b { display: block; font-family: var(--serif); font-size: 17px; font-weight: 600; margin-bottom: 4px; }
+  .highlights span { color: var(--muted); font-size: 14.5px; line-height: 1.45; display: block; }
+
+  /* Project cards with figures */
+  .project {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 24px; margin-bottom: 20px;
+    display: grid; grid-template-columns: 1fr 300px; gap: 26px; align-items: start;
+  }
+  .project.no-fig { grid-template-columns: 1fr; }
+  .project.current { border-left: 3px solid var(--accent); }
+  .meta { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .tag-now { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); margin-left: 8px; vertical-align: 2px; }
+  .project ul { margin: 0 0 12px; padding-left: 20px; }
+  .project li { margin: 3px 0; }
+  .data { font-size: 14.5px; color: var(--muted); margin: 0; }
+  .data b { color: var(--ink); font-weight: 600; }
+  figure { margin: 0; }
+  figure img { width: 100%; border-radius: 8px; border: 1px solid var(--line); background: var(--chip); cursor: zoom-in; }
+  figcaption { font-size: 13.5px; color: var(--muted); margin-top: 8px; line-height: 1.4; }
+
+  .pub { display: grid; grid-template-columns: 1fr 240px; gap: 26px; align-items: start;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+  .pub .kind { font-size: 12.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .pub .venue { color: var(--muted); font-style: italic; }
+  .btn { display: inline-block; margin-top: 10px; margin-right: 8px; font-size: 14.5px; font-weight: 600; border: 1px solid var(--accent); padding: 5px 14px; border-radius: 7px; }
+  .btn:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
+
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { display: grid; grid-template-columns: 1fr auto; gap: 2px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: none; }
+  .rows .what { font-weight: 600; }
+  .rows .where { color: var(--muted); font-size: 15px; grid-column: 1; }
+  .rows .when { color: var(--muted); font-size: 15px; white-space: nowrap; grid-row: 1; grid-column: 2; }
+
+  .skills { display: grid; grid-template-columns: 190px 1fr; gap: 14px 24px; margin: 0; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; color: var(--muted); }
+
+  .outreach { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .outreach article { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .outreach article img { border: none; border-radius: 0; aspect-ratio: 16 / 10; object-fit: cover; width: 100%; }
+  .outreach .body { padding: 18px 20px 20px; }
+  .outreach .when { color: var(--muted); font-size: 14.5px; margin-bottom: 8px; }
+  .outreach article.wide { grid-column: 1 / -1; }
+
+  footer { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--line); padding-top: 16px; margin-top: 56px; }
+
+  /* Lightbox */
+  .lightbox { position: fixed; inset: 0; background: rgba(10,12,18,.88); display: none; place-items: center; padding: 24px; z-index: 50; cursor: zoom-out; }
+  .lightbox.open { display: grid; }
+  .lightbox img { max-height: 90vh; max-width: 95vw; border-radius: 6px; }
+
+  @media (max-width: 900px) {
+    .hero-inner { flex-direction: column; align-items: flex-start; gap: 22px; padding: 52px 20px 76px; }
+    .photo { width: 116px; height: 116px; }
+    .photo span { font-size: 42px; }
+    h1 { font-size: 40px; }
+    .credit { left: 20px; right: 20px; max-width: none; text-align: left; }
+    .tabs-inner { padding: 0 10px; }
+    main { padding: 32px 20px 60px; }
+    .project, .pub { grid-template-columns: 1fr; }
+    .project figure, .pub figure { order: -1; }
+    .highlights { grid-template-columns: 1fr; }
+    .outreach { grid-template-columns: 1fr; }
+    .skills { grid-template-columns: 1fr; gap: 2px; }
+    .skills dd { margin-bottom: 12px; }
+  }
+  @media (max-width: 520px) {
+    .rows li { grid-template-columns: 1fr; }
+    .rows .when { grid-row: auto; grid-column: 1; }
+    .project, .pub { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="photo">
+      <span aria-hidden="true">MV</span>
+      <!-- Add a square photo named photo.jpg to the images folder and it will appear here -->
+      <img src="IMG_1964 (1).jpg" alt="Meghna Varma" onerror="this.remove()">
+    </div>
+    <div>
+      <h1>Meghna Varma</h1>
+      <p class="role">Master's student &middot; Intern at Institut d'Astrophysique de Paris</p>
+      <div class="status">Seekinga PhD position in galaxy formation and evolution and large scale structure</div>
+      <ul class="links">
+        <li><a href="mailto:meghna.varma@learningplanetinstitute.org"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM19.1 7H4.9l7.1 4.3L19.1 7z"/></svg>Email</a></li>
+        <li><a href="cv.pdf"><svg viewBox="0 0 24 24"><path d="M6 2h8l6 6v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm7 1.5V9h5.5L13 3.5zM8 13h8v1.6H8V13zm0 3.4h8V18H8v-1.6z"/></svg>CV (PDF)</a></li>
+        <li><a href="https://github.com/MeghnaV7"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a></li>
+        <li><a href="https://linkedin.com/in/meghna-varma-756084212"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg>LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+ <!-- Background image credit. Keep visible. -->
+<p class="credit" id="hero-credit">
+  Background: cropped and darkened Webb image of the spiral galaxy LEDA 2046648 in Hercules.
+  Image: ESA/Webb, NASA &amp; CSA, A. Martel.
+  <a href="https://esawebb.org/images/potm2301a/">Source</a>,
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+</p>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="tabs-inner">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#education">Education</a>
+    <a href="#awards">Awards</a>
+    <!-- <a href="#skills">Skills</a> -->
+    <a href="#Astro_activities">Astronomical Activities</a>
+    <a href="#outreach">Outreach</a>
+  </div>
+</nav>
+
+  <main>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="panel" id="tab-about" data-tab="about">
+      <h2>About</h2>
+      <p class="lead">My research interests lie in the formation and evolution of galaxies and how their surroundings in the cosmic web shape them. I currently study protoclusters and the properties of galaxies within the protocluster environment at cosmic noon. At the Institut d'Astrophysique de Paris, with Dr. Clotilde Laigle, I am cross-correlating IGM selected protoclusters detected through Lyman-&alpha; forest tomography (LATIS survey; <a href="https://scixplorer.org/link_gateway/2025ApJ...988...47N/doi:10.3847/1538-4357/ade0b2">Newman et al. 2025</a>) with photometric galaxies from COSMOS and COSMOS-Web, to compare the properties of galaxies in protoclusters with those in average-density regions at high redshift.</p>
+      <!-- <p>Before this, I worked on the diversity of galactic discs at <i>z</i>&nbsp;&sim;&nbsp;6 in the Obelisk cosmological simulation, the post-merger equilibrium of the M31 disc, and the clustering of <i>z</i>&nbsp;&sim;&nbsp;4 galaxies in Subaru HSC-SSP. Across these projects I have worked with both large observational catalogues and simulations, and I want to keep doing both in a PhD.</p> -->
+      <ul class="chips">
+        <li>Galaxy evolution at high redshift</li>
+        <li>Galaxy environment &amp; protoclusters</li>
+        <li>Cosmic web &amp; IGM tomography</li>
+        <li>Galaxy morphology &amp; kinematics</li>
+        <li>Clustering statistics</li>
+        <li>Cosmological simulations</li>
+      </ul>
+      <div class="highlights">
+        <a href="#research"><b>Current project</b><span>IGM tomography and galaxy environment at IAP</span></a>
+        <a href="#publications"><b>Latest publication</b><span>High-<i>z</i> galactic discs, SF2A 2025 proceedings</span></a>
+        <a href="#outreach"><b>Outreach</b><span>Science communication and teaching</span></a>
+      </div>
+    </section>
+
+    <!-- ===================== RESEARCH ===================== -->
+    <!-- To change a figure: replace the file in the images folder, keeping the same name. -->
+    <section class="panel" id="tab-research" data-tab="research" hidden>
+      <h2>Research</h2>
+
+      <article class="project current">
+        <div>
+          <h3>Galaxies and their environment at high redshift: IGM tomography meets the cosmic web <span class="tag-now">Current</span></h3>
+          <div class="meta"><b>Institut d'Astrophysique de Paris</b> &middot; Supervisor: Dr. Clotilde Laigle &middot; Sep 2026 &ndash; present</div>
+          <ul>
+            <li>Using IGM tomography maps at 2.2 &lt; <i>z</i> &lt; 2.8 and cross-correlating them with photometric galaxies and a photo-<i>z</i> cosmic web reconstruction.</li>
+            <li>Comparing galaxy morphology and star-formation rate in protoclusters against average-density regions.</li>
+          </ul>
+          <p class="data"><b>Data:</b> LATIS IGM tomography maps; COSMOS and COSMOS-Web photometric catalogues</p>
+        </div>
+        <figure>
+          <img src="plots_results (1) (1).png" alt="IGM tomography map with galaxies" loading="lazy" onerror="this.parentNode.remove()">
+          <figcaption>20 IGM selected protoclusters (projection)</figcaption>
+        </figure>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Diversity of galactic discs at high redshift in cosmological simulations</h3>
+          <div class="meta"><b>Observatoire de Paris</b> &middot; Supervisor: Dr. Maxime Trebitsch &middot; Feb &ndash; Jul 2025</div>
+          <ul>
+            <li>Fitted two-component (bulge + disc) models to simulated galaxies and computed <i>V</i>/&sigma;.</li>
+            <li>Measured morphological diversity, the disc-like fraction and the degree of rotational support.</li>
+            <li>Presented as a poster at SF2A 2025 and published in the conference proceedings.</li>
+          </ul>
+          <p class="data"><b>Data:</b> galaxies at <i>z</i>&nbsp;&sim;&nbsp;6 in the Obelisk simulation</p>
+        </div>
+        <figure>
+          <img src="fits14215.png" alt="Galactic morphology of the most massive galaxy at z=6 in the simulation" loading="lazy" onerror="this.parentNode.remove()">
+          <figcaption>Galactic morphology of the most massive galaxy at z=6 in the simulation</figcaption>
+        </figure>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Equilibrium and stability of stellar and gaseous discs after a merger</h3>
+          <div class="meta"><b>Observatoire de Paris, Meudon</b> &middot; Supervisors: Dr. Fran&ccedil;ois Hammer, Dr. Yanbin Yang &middot; Sep 2024 &ndash; Jan 2025</div>
+          <ul>
+            <li>Built energy versus angular momentum diagrams across epochs of an M31 merger model.</li>
+            <li>Found that the inner disc settles into a new equilibrium while the outer disc is reshaped by tides and mass loss.</li>
+          </ul>
+          <p class="data"><b>Data:</b> hydrodynamical M31 merger simulation (GIZMO)</p>
+        </div>
+        <figure>
+          <img src="xy_evolution.gif" alt="Infall of gas into a disc in time after merger" loading="lazy" onerror="this.parentNode.remove()">
+          <figcaption>Infall of gas into a disc in time after merger</figcaption>
+        </figure>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Statistical properties of high-redshift galaxies</h3>
+          <div class="meta"><b>Cochin University of Science and Technology, India</b> &middot; Supervisor: Dr. Charles Jose &middot; Dec 2022 &ndash; Aug 2024</div>
+          <ul>
+            <li>Measured the clustering of <i>z</i>&nbsp;&sim;&nbsp;4 galaxies with the two-point correlation function (Master's thesis).</li>
+            <li>Searched for Baryon Acoustic Oscillations at <i>z</i>&nbsp;&sim;&nbsp;3&ndash;5. No clear detection, most likely limited by sample size.</li>
+          </ul>
+          <p class="data"><b>Data:</b> Subaru HSC-SSP photometric galaxies; AbacusSummit and Uchuu N-body simulations</p>
+        </div>
+        <figure>
+          <img src="tpcf_26mag.png" alt="Two-point correlation function of z ~ 4 galaxies" loading="lazy" onerror="this.parentNode.remove()">
+          <figcaption>Two-point correlation function of z ~ 4 galaxies with mag</i> &lt; 26</figcaption>
+        </figure>
+      </article>
+
+      <article class="project no-fig">
+        <div>
+          <h3>Shorter projects</h3>
+          <ul class="rows">
+            <li>
+              <span class="what">Local galaxies as time machines: biases in cosmic evolution</span>
+              <span class="when">Jul 2023</span>
+              <span class="where">Instituto de Astrof&iacute;sica e Ci&ecirc;ncias do Espa&ccedil;o, Lisbon &middot; Dr. Ana Paulino-Afonso &middot; Artificially redshifted AMUSING galaxies with FERENGI to quantify observational biases at high <i>z</i>.</span>
+            </li>
+            <li>
+              <span class="what">Image simulation for the INSIST mission</span>
+              <span class="when">Feb &ndash; Aug 2024</span>
+              <span class="where">Ahmedabad University, India &middot; Dr. Samyaday Choudhury &middot; Adapted the PISTA package to simulate images for the planned Indian Spectroscopic and Imaging Space Telescope.</span>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== PUBLICATIONS ===================== -->
+    <section class="panel" id="tab-publications" data-tab="publications" hidden>
+      <h2>Publications &amp; talks</h2>
+      <div class="pub">
+        <div>
+          <div class="kind">Conference proceedings</div>
+          <div><b>Varma, M.</b>, Trebitsch, M. (2025). Diversity of galactic discs at high <i>z</i> in cosmological simulations. <span class="venue">Proceedings of the SF2A 2025 Conference.</span></div>
+          <a class="btn" href="https://sf2a.eu/proceedings/2025/2025sf2a.conf.319V.pdf">Read the PDF</a>
+          <div class="kind" style="margin-top:26px">Poster</div>
+          <div>Diversity of galactic discs at high <i>z</i> in cosmological simulations. <span class="venue">Soci&eacute;t&eacute; Fran&ccedil;aise d'Astronomie et d'Astrophysique (SF2A), Toulouse, July 2025.</span></div>
+        </div>
+        <figure>
+          <img src="images/Varma_S09-1.png" alt="SF2A 2025 poster" loading="lazy" onerror="this.parentNode.remove()">
+          <figcaption>Click to enlarge.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="panel" id="tab-education" data-tab="education" hidden>
+      <h2>Education</h2>
+      <ul class="rows">
+        <li>
+          <span class="what">M2 Approaches to Interdisciplinary Research and Education</span>
+          <span class="when">2026 &ndash; present</span>
+          <span class="where">Learning Planet Institute, Universit&eacute; Paris Cit&eacute;</span>
+        </li>
+        <li>
+          <span class="what">M2 Space Science and Technology, International Research Track</span>
+          <span class="when">2024 &ndash; 2025</span>
+          <span class="where">Observatoire de Paris, PSL</span>
+        </li>
+        <li>
+          <span class="what">MSc Physics</span>
+          <span class="when">2021 &ndash; 2023</span>
+          <span class="where">Mahatma Gandhi University, Kerala, India</span>
+        </li>
+        <li>
+          <span class="what">BSc Physics</span>
+          <span class="when">2018 &ndash; 2021</span>
+          <span class="where">Mahatma Gandhi University, Kerala, India &middot; Best outgoing student of the batch</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================== AWARDS ===================== -->
+    <section class="panel" id="tab-awards" data-tab="awards" hidden>
+      <h2>Scholarships &amp; awards</h2>
+      <ul class="rows">
+        <li><span class="what">Fondation Bettencourt Schueller Scholarship</span><span class="when">2026 &ndash; 27</span><span class="where">Learning Planet Institute, managed by Campus France</span></li>
+        <li><span class="what">French Government Charpak Master's Scholarship of Excellence</span><span class="when">2024 &ndash; 25</span><span class="where">Merit-based, Government of France</span></li>
+        <li><span class="what">International Mobility Grant</span><span class="when">2024 &ndash; 25</span><span class="where">Graduate Program in Astrophysics, PSL University</span></li>
+        <li><span class="what">INSPIRE Scholarship (SHE scheme)</span><span class="when">2018 &ndash; 23</span><span class="where">Merit-based, Department of Science and Technology, Government of India</span></li>
+        <!-- <li><span class="what">GATE (Physics) qualified</span><span class="when">2023</span><span class="where">National graduate aptitude test, India</span></li> -->
+        <!-- <li><span class="what">JAM qualified</span><span class="when">2021</span><span class="where">National MSc admission test, India</span></li> -->
+      </ul>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <!-- <section class="panel" id="tab-skills" data-tab="skills" hidden>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt><dd>Python, C++, SQL; Git/GitHub</dd>
+        <dt>Data analysis</dt><dd>Bayesian statistics, MCMC, two-point statistics, model fitting, machine learning, data visualisation</dd>
+        <dt>Simulations</dt><dd>Obelisk, GIZMO, AbacusSummit, Uchuu</dd>
+        <dt>Computing</dt><dd>High-performance computing, parallel programming (OpenMPI)</dd>
+        <dt>Astro software</dt><dd>TOPCAT, SAOImage DS9, SExtractor, HEASoft</dd>
+        <dt>Languages</dt><dd>English (C2), French (A2&ndash;B1), Malayalam, Hindi</dd>
+      </dl>
+    </section> -->
+
+    <!-- ===================== SCHOOLS ===================== -->
+    <section class="panel" id="tab-Astro_activities" data-tab="Astro_activities" hidden>
+      <h2>Schools &amp; workshops</h2>
+      <ul class="rows">
+        <li><span class="what">Astro Hack Week</span><span class="when">Oct 2022</span><span class="where">Max Planck Institute for Astronomy, Heidelberg &middot; Contributed to <i>jdaviz</i>, a JWST data visualisation tool &middot; <a href="certificates/astro-hack-week-2022.pdf" target="_blank" rel="noopener noreferrer">Certificate</a></span></span></li>
+        <li><span class="what">Summer School on Astronomy</span><span class="when">Jul 2022</span><span class="where">Indian Institute of Astrophysics, Bangalore</span></li>
+        <li><span class="what">UVIT (Ultra-Violet Imaging Telescope) data analysis on galaxies workshop</span><span class="when">2022</span><span class="where">Inter-University Centre for Astronomy and Astrophysics (IUCAA)</span></li>
+        <li><span class="what">Astro-Sat high-energy workshop </span><span class="when">2022</span><span class="where">Inter-University Centre for Astronomy and Astrophysics (IUCAA)</span></li>
+        <li><span class="what">Introductory Summer School on Astronomy and Astrophysics</span><span class="when">2021</span><span class="where">IUCAA, Pune</span></li>
+        <li><span class="what">Radio Astronomy Winter School</span><span class="when">2020 &ndash; 21</span><span class="where">National Centre for Radio Astrophysics (TIFR), Pune</span></li>
+      </ul>
+    </section>
+
+    <!-- ===================== OUTREACH (edit this tab) ===================== -->
+    <!--
+      HOW TO EDIT
+      - Each <article> below is one activity. Change the text between the tags.
+      - For the photo, put your image in the images folder and change src="images/..." to its name.
+        If you remove the <img> line, the card simply shows without a photo.
+      - To add an activity, copy one whole <article> ... </article> block and paste it below.
+      - To delete one, remove its whole <article> ... </article> block.
+      - Add class="wide" to an article to make it span the full width.
+    -->
+    <section class="panel" id="tab-outreach" data-tab="outreach" hidden>
+      <h2>Outreach</h2>
+      <p class="lead">Alongside scientific research, I work towards the gender equality in Astronomy. Currently I am carrying out a qualitative research to understand the structural barriers faced by women in academia in the field of astronomy. More details regarding the research will be updated here soon.</p>
+
+      <div class="outreach">
+
+        <article>
+          <img src="images/outreach-1.jpg" alt="[Describe the photo]" loading="lazy" onerror="this.remove()">
+          <div class="body">
+            <h3>Qualitative research on gender equality in astronomy in India and France</h3>
+            <div class="when">October-present &middot; Paris, France</div>
+            <p>
+              Survey active:
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfmMUS3AFTMYCREFGexwqv81dAr7w0IlHoeAZ2gaSCN-74sXw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">
+              Take part in the survey
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <!-- <article>
+          <img src="images/outreach-2.jpg" alt="[Describe the photo]" loading="lazy" onerror="this.remove()">
+          <div class="body">
+            <h3>[Activity title]</h3>
+            <div class="when">[Month Year] &middot; [Place]</div>
+            <p>[What you did, for whom, and how many people took part.]</p>
+          </div>
+        </article> -->
+        
+        <article class="wide">
+        <div class="body">
+          <h3>Physics and mathematics tutoring</h3>
+          <div class="when">Feb 2024 &ndash; present &middot; Online</div>
+          <p>I tutor high-school and undergraduate students in physics and mathematics through <a href="https://www.superprof.co.in/recent-postgraduate-physics-open-taking-online-tuition-classes-for-school-students-both-physics-and-mathematics.html">Superprof</a>.</p>
+        </div>
+      </article>
+      </div>
+        <p class="collab">Would you like to work with me on an outreach activity? Write to me at <a href="mailto:meghna.varma@learningplanetinstitute.org?subject=Outreach%20collaboration">meghna.varma@learningplanetinstitute.org</a>.</p>
+      </section>
+    </section>
+
+    <footer>Last updated November 2026</footer>
+  </main>
+
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<script>
+  (function () {
+    var panels = document.querySelectorAll(".panel");
+    var links = document.querySelectorAll(".tabs a");
+    var names = Array.prototype.map.call(panels, function (p) { return p.dataset.tab; });
+
+    function show(name, scroll) {
+      if (names.indexOf(name) === -1) name = "about";
+      panels.forEach(function (p) { p.hidden = p.dataset.tab !== name; });
+      links.forEach(function (a) {
+        if (a.getAttribute("href") === "#" + name) {
+          a.setAttribute("aria-current", "page");
+          if (window.innerWidth <= 900) a.scrollIntoView({ block: "nearest", inline: "center" });
+        } else a.removeAttribute("aria-current");
+      });
+      if (scroll) {
+        var nav = document.querySelector(".tabs");
+        var top = document.querySelector(".hero").offsetHeight;
+        if (window.pageYOffset > top) window.scrollTo({ top: top, behavior: "smooth" });
+      }
+    }
+
+    // If images/header.jpg has not been added yet, the simulated cosmic web shows instead: fix the credit
+    var probe = new Image();
+    probe.onerror = function () {
+      document.getElementById("hero-credit").textContent = "Background: spiral galaxy named LEDA 2046648";
+    };
+    probe.src = "webb-flickr-52660766241-63ab077ba6-4k-slice.jpg";
+
+    window.addEventListener("hashchange", function () { show(location.hash.slice(1), true); });
+    show(location.hash.slice(1), false);
+
+    // Click a figure to enlarge it
+    var box = document.getElementById("lightbox"), big = box.querySelector("img");
+    document.querySelectorAll("figure img").forEach(function (img) {
+      img.addEventListener("click", function () { big.src = img.src; big.alt = img.alt; box.classList.add("open"); });
+    });
+    box.addEventListener("click", function () { box.classList.remove("open"); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") box.classList.remove("open"); });
+  })();
+</script>
+</body>
+</html>
